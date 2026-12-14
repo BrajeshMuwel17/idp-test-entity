@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: svc-org-level-test
+  description: Test entity for org-level service svc
+  annotations:
+    harness.io/services: "Harness CD: https://qa0.harness.io/ng/account/zEaak-FLS425IEO7OLzMUg/module/cd"
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/brajesh.muwel
+  harnessService:
+    identifier: svc
+    orgIdentifier: default
